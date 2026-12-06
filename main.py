@@ -31,8 +31,8 @@ ENTRY = (
     "her soup before the next wave parks her by the kitchen.\n"
     "Why replay: Every shift changes tide speed and direction, weather, "
     "and which regulars arrive with odd requests, while unlocked stools, "
-    "rafts and umbrellas behave differently in the water, so no layout "
-    "ever stays solved."
+    "rafts and umbrellas behave differently in the water and regulars "
+    "remember how you treated them, so no layout ever stays solved."
 )
 
 PRIMARY = Path("/output/entry.txt")
